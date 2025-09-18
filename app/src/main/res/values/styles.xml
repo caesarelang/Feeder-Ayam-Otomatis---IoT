@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Futuristic App Theme -->
+    <style name="FuturisticTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/neural_purple</item>
+        <item name="colorPrimaryDark">@color/deep_space_blue</item>
+        <item name="colorAccent">@color/quantum_blue</item>
+        <item name="android:windowBackground">@drawable/futuristic_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/cyber_black</item>
+        <item name="android:windowTranslucentStatus">true</item>
+    </style>
+
+    <!-- Holographic Text Style -->
+    <style name="HolographicTextStyle">
+        <item name="android:textColor">@color/holographic_cyan</item>
+        <item name="android:shadowColor">@color/holographic_cyan</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">8</item>
+    </style>
+
+    <!-- Quantum Button Style -->
+    <style name="QuantumButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/quantum_button_background</item>
+        <item name="android:textColor">@color/neon_white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:elevation">8dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Neural Network Card Style -->
+    <style name="NeuralCardStyle" parent="CardView">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">16dp</item>
+        <item name="cardBackgroundColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Cyber Text Style -->
+    <style name="CyberTextStyle">
+        <item name="android:textColor">@color/cyber_gray</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Status Text Style -->
+    <style name="StatusTextStyle">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">8</item>
+    </style>
+
+    <!-- Analytics Text Style -->
+    <style name="AnalyticsTextStyle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Quantum Dialog Style -->
+    <style name="QuantumDialogStyle" parent="Theme.AppCompat.Light.Dialog">
+        <item name="android:windowBackground">@drawable/quantum_dialog_background</item>
+        <item name="colorAccent">@color/quantum_blue</item>
+        <item name="android:textColor">@color/neon_white</item>
+        <item name="android:textColorPrimary">@color/holographic_cyan</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
+    <!-- Neon Header Style -->
+    <style name="NeonHeaderStyle">
+        <item name="android:textColor">@color/quantum_blue</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:shadowColor">@color/quantum_blue</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+        <item name="android:shadowRadius">12</item>
+    </style>
+
+    <!-- Subtitle Futuristic Style -->
+    <style name="SubtitleFuturisticStyle">
+        <item name="android:textColor">@color/cyber_gray</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <!-- Holographic Card Style -->
+    <style name="HolographicCardStyle" parent="CardView">
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">20dp</item>
+        <item name="cardBackgroundColor">@android:color/transparent</item>
+        <item name="android:layout_margin">16dp</item>
+    </style>
+
+    <!-- Quantum Scheduler Card Style -->
+    <style name="QuantumSchedulerCardStyle" parent="CardView">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">12dp</item>
+        <item name="cardBackgroundColor">@android:color/transparent</item>
+        <item name="android:layout_margin">12dp</item>
+    </style>
+
+    <!-- Activate Button Style -->
+    <style name="ActivateButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/activate_button_background</item>
+        <item name="android:textColor">@color/neon_white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <!-- Deactivate Button Style -->
+    <style name="DeactivateButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/deactivate_button_background</item>
+        <item name="android:textColor">@color/neon_white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <!-- Quantum Scheduler Button Style -->
+    <style name="QuantumSchedulerButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/quantum_button_background</item>
+        <item name="android:textColor">@color/neon_white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <!-- Analytics Container Style -->
+    <style name="AnalyticsContainerStyle">
+        <item name="android:background">@drawable/analytics_background</item>
+        <item name="android:padding">24dp</item>
+    </style>
+
+    <!-- Analytics Label Style -->
+    <style name="AnalyticsLabelStyle">
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <!-- Analytics Value Style -->
+    <style name="AnalyticsValueStyle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <!-- Floating Action Button Style -->
+    <style name="FuturisticFABStyle" parent="Widget.Design.FloatingActionButton">
+        <item name="backgroundTint">@color/quantum_blue</item>
+        <item name="tint">@color/neon_white</item>
+        <item name="elevation">16dp</item>
+        <item name="pressedTranslationZ">20dp</item>
+    </style>
+
+    <!-- Status Icon Style -->
+    <style name="StatusIconStyle">
+        <item name="android:background">@drawable/center_icon_glow</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+    <!-- Ring Animation Style -->
+    <style name="RingAnimationStyle">
+        <item name="android:layout_centerInParent">true</item>
+    </style>
+
+    <!-- Outer Ring Style -->
+    <style name="OuterRingStyle" parent="RingAnimationStyle">
+        <item name="android:background">@drawable/outer_glow_ring</item>
+        <item name="android:layout_width">180dp</item>
+        <item name="android:layout_height">180dp</item>
+    </style>
+
+    <!-- Inner Ring Style -->
+    <style name="InnerRingStyle" parent="RingAnimationStyle">
+        <item name="android:background">@drawable/inner_power_ring</item>
+        <item name="android:layout_width">140dp</item>
+        <item name="android:layout_height">140dp</item>
+    </style>
+
+    <!-- Status Indicator Style -->
+    <style name="StatusIndicatorStyle">
+        <item name="android:background">@drawable/status_indicator</item>
+        <item name="android:layout_width">8dp</item>
+        <item name="android:layout_height">8dp</item>
+        <item name="android:layout_marginEnd">6dp</item>
+    </style>
+
+    <!-- Quantum Indicator Style -->
+    <style name="QuantumIndicatorStyle">
+        <item name="android:background">@drawable/quantum_indicator</item>
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+    </style>
+
+    <!-- Connection Status Style -->
+    <style name="ConnectionStatusStyle">
+        <item name="android:background">@drawable/pulse_animation</item>
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+    </style>
+
+    <!-- Time Display Style -->
+    <style name="TimeDisplayStyle">
+        <item name="android:textColor">@color/cyber_gray</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginTop">8dp</item>
+    </style>
+
+    <!-- Holographic Section Header Style -->
+    <style name="HolographicSectionHeaderStyle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginBottom">16dp</item>
+        <item name="android:shadowRadius">6</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">0</item>
+    </style>
+
+
+    <!-- Neural Network Header Container Style -->
+    <style name="NeuralHeaderContainerStyle">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_marginBottom">32dp</item>
+    </style>
+
+    <!-- Robot Icon Style -->
+    <style name="RobotIconStyle">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="android:background">@drawable/circular_glow_background</item>
+    </style>
+
+    <!-- Particle Background Style -->
+    <style name="ParticleBackgroundStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/particle_animation</item>
+    </style>
+
+    <!-- Holographic Control Panel Style -->
+    <style name="HolographicControlPanelStyle">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginBottom">16dp</item>
+    </style>
+
+    <!-- Button Container Style -->
+    <style name="ButtonContainerStyle" parent="CardView">
+        <item name="cardCornerRadius">30dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardBackgroundColor">@android:color/transparent</item>
+    </style>
+
+    <!-- System Analytics Container Style -->
+    <style name="SystemAnalyticsContainerStyle">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <!-- Analytics Item Style -->
+    <style name="AnalyticsItemStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Uptime Color Style -->
+    <style name="UptimeColorStyle" parent="AnalyticsValueStyle">
+        <item name="android:textColor">@color/quantum_green</item>
+    </style>
+
+    <!-- Cycles Color Style -->
+    <style name="CyclesColorStyle" parent="AnalyticsValueStyle">
+        <item name="android:textColor">@color/quantum_orange</item>
+    </style>
+
+    <!-- Efficiency Color Style -->
+    <style name="EfficiencyColorStyle" parent="AnalyticsValueStyle">
+        <item name="android:textColor">@color/quantum_pink</item>
+    </style>
+
+    <!-- Main Container Style -->
+    <style name="MainContainerStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">24dp</item>
+    </style>
+
+</resources>
